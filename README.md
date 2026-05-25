@@ -1,1 +1,1 @@
-# Math_art
+# Desmos Art Renderer using Bezier Curves
